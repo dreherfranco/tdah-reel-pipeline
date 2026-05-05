@@ -1,0 +1,24 @@
+# Prompt de referencia — Fase 8: Cognitive Load QA
+# Documenta las dimensiones y umbrales del QA de phase8_qa.py
+
+DIMENSIONES NEXIA (consistencia visual):
+  identidad  → ¿El elemento principal es coherente con la Scene Bible?
+  ambiente   → ¿El fondo respeta las restricciones negativas?
+  fisica     → ¿El movimiento descrito es plausible físicamente?
+  camara     → ¿El encuadre respeta el aspecto 9:16?
+  texto      → ¿No hay instrucciones que generen artefactos de texto?
+  duracion   → ¿La duración objetivo (3s) es alcanzable?
+
+DIMENSIONES TDAH (consistencia cognitiva — NUEVAS):
+  carga_cognitiva → ≤3 elementos visuales simultáneos en la escena
+  saliencia       → Elemento principal ocupa ≥40% del frame
+  recompensa      → La escena incluye un micro-refuerzo visual al cerrar
+  legibilidad     → Frase en pantalla ≤5 palabras y contraste ≥7:1
+
+UMBRALES DE APROBACIÓN:
+  score_global    ≥ 0.75  (promedio de las 10 dimensiones)
+  score_cognitivo ≥ 0.80  (promedio de las 4 dimensiones TDAH)
+
+ACCIÓN SI FALLA:
+  score < umbral → escena marcada para regenerar con prompt más restrictivo
+  reel_aprobado = false → no se compone el reel final hasta resolver las escenas fallidas

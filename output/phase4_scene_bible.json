@@ -1,0 +1,55 @@
+{
+  "visual": {
+    "ambiente": "Fondo minimalista con texturas suaves y colores pastel para representar la complejidad de la economía de la atención",
+    "camara": {
+      "aspecto": "9:16",
+      "lente": "35mm",
+      "estilo": "cinematográfico"
+    },
+    "restricciones_negativas": [
+      "no texto en espiral",
+      "no colores fluorescentes"
+    ]
+  },
+  "tdah": {
+    "max_words_on_screen": 5,
+    "max_visual_elements": 3,
+    "contrast_ratio_min": 7.0,
+    "color_palette": [
+      "#FF3B30",
+      "#FFFFFF",
+      "#1C1C1E"
+    ],
+    "font": "Inter Bold",
+    "font_size_min_px": 48,
+    "motion_type": "purposeful_not_random",
+    "reward_signal_every_n_seconds": 2,
+    "audio_voice_delay_seconds": 0.5
+  },
+  "escenas": [
+    {
+      "id": 1,
+      "tiempo": "0s-3s",
+      "rol": "hook",
+      "frase_pantalla": "No estás roto",
+      "descripcion_visual": "Una pantalla minimalista con el texto 'No estás roto' en el centro, con un fondo suave y pastel",
+      "prompt_tecnico_en": "Vertical 9:16 cinematic clip. A calm and empathetic background with the phrase 'No estás roto' in the center. Camera: 35mm lens, cinematographic style. No spiral text, no fluorescent colors. Duration: 3s."
+    },
+    {
+      "id": 2,
+      "tiempo": "3s-7s",
+      "rol": "desarrollo",
+      "frase_pantalla": "El sistema te engaña",
+      "descripcion_visual": "Un plano de una persona mirando una pantalla con una interfaz de usuario compleja, con el texto 'El sistema te engaña' en la parte superior",
+      "prompt_tecnico_en": "Vertical 9:16 cinematic clip. A person looking at a complex user interface on a screen, with the phrase 'El sistema te engaña' at the top. Camera: 35mm lens, cinematographic style, with a slight pan to emphasize the complexity. No spiral text, no fluorescent colors. Duration: 4s."
+    },
+    {
+      "id": 3,
+      "tiempo": "7s-10s",
+      "rol": "cierre",
+      "frase_pantalla": "Toma el control",
+      "descripcion_visual": "Una pantalla con un botón o un interruptor que se activa, con el texto 'Toma el control' en la parte superior",
+      "prompt_tecnico_en": "Vertical 9:16 cinematic clip. A screen with a button or switch being activated, with the phrase 'Toma el control' at the top. Camera: 35mm lens, cinematographic style, with a slight zoom to emphasize the action. No spiral text, no fluorescent colors. Duration: 3s."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "hooks_candidatos": [
+    {
+      "hook": "No estás roto",
+      "puntuacion": 9,
+      "razon": "Genera identificación inmediata y sorpresa constructiva"
+    },
+    {
+      "hook": "Atención secuestrada",
+      "puntuacion": 8,
+      "razon": "Interrumpe el scroll, pero puede ser percibido como negativo"
+    },
+    {
+      "hook": "Dopamina en juego",
+      "puntuacion": 6,
+      "razon": "Técnico y abstracto, puede no generar identificación inmediata"
+    }
+  ],
+  "hook_seleccionado": "No estás roto",
+  "criterio_seleccion": "Este hook es el óptimo porque genera identificación inmediata y sorpresa constructiva, es breve y claro, y evita lenguaje técnico o abstracto",
+  "frases_por_escena": {
+    "escena_1": "No estás roto",
+    "escena_2": "El sistema te engaña",
+    "escena_3": "Toma el control"
+  }
+}

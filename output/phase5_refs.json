@@ -1,0 +1,29 @@
+{
+  "references": [
+    {
+      "scene_id": 1,
+      "image_path": "output\\ref_scene_1.png",
+      "prompt": "Vertical 9:16 cinematic frame, high contrast. Fondo blanco con texto en rojo (#FF3B30) en el centro de la pantalla Clean background, maximum 3 visual elements, main element occupies 40% of frame. Negative: no texto en espiral, no patrones geométricos complejos.",
+      "frase": "No estás roto",
+      "generated": true,
+      "provider": "pollinations.ai/flux"
+    },
+    {
+      "scene_id": 2,
+      "image_path": "output\\ref_scene_2.png",
+      "prompt": "Vertical 9:16 cinematic frame, high contrast. Fondo gris oscuro (#1C1C1E) con un teléfono móvil en el centro, mostrando una pantalla con un scroll infinito Clean background, maximum 3 visual elements, main element occupies 40% of frame. Negative: no texto en espiral, no patrones geométricos complejos.",
+      "frase": "El scroll te engaña",
+      "generated": true,
+      "provider": "pollinations.ai/flux"
+    },
+    {
+      "scene_id": 3,
+      "image_path": "output\\ref_scene_3.png",
+      "prompt": "Vertical 9:16 cinematic frame, high contrast. Fondo blanco con un botón rojo (#FF3B30) en el centro, y el texto 'Toma el control' debajo Clean background, maximum 3 visual elements, main element occupies 40% of frame. Negative: no texto en espiral, no patrones geométricos complejos.",
+      "frase": "Toma el control",
+      "generated": true,
+      "provider": "pollinations.ai/flux"
+    }
+  ],
+  "total": 3
+}

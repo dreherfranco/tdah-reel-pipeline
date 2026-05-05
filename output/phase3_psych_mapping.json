@@ -1,0 +1,64 @@
+{
+  "mapeo": [
+    {
+      "recurso": "Hook textual de alto impacto en el primer frame",
+      "concepto_psicologico": "Atención selectiva",
+      "mecanismo": "El hook textual captura la atención del usuario debido a su impacto y relevancia, permitiéndole seleccionar y enfocarse en el mensaje principal. Esto activa la atención selectiva, que filtra la información irrelevante y se centra en el estímulo más importante."
+    },
+    {
+      "recurso": "Paleta de alto contraste (#FF3B30, #FFFFFF, #1C1C1E)",
+      "concepto_psicologico": "Saliencia visual",
+      "mecanismo": "La paleta de alto contraste hace que los elementos visuales resalten y capturen la atención del usuario, aumentando su saliencia visual y haciéndolos más perceptibles. Esto se debe a que el contraste entre colores llama la atención y destaca la información importante."
+    },
+    {
+      "recurso": "Corte de escena cada 3 segundos",
+      "concepto_psicologico": "Novedad",
+      "mecanismo": "El corte de escena cada 3 segundos introduce novedad y variedad en el video, lo que mantiene al usuario enganchado y atento. La novedad estimula la curiosidad y la exploración, ya que el cerebro busca procesar y entender la nueva información."
+    },
+    {
+      "recurso": "Paleta de alto contraste (#FF3B30, #FFFFFF, #1C1C1E)",
+      "concepto_psicologico": "Contraste",
+      "mecanismo": "El contraste entre colores en la paleta visual hace que los elementos visuales se destaquen y capturen la atención del usuario, lo que facilita la percepción y el procesamiento de la información. El contraste también ayuda a reducir la ambigüedad y a aumentar la claridad visual."
+    },
+    {
+      "recurso": "Máximo 5 palabras por escena en pantalla",
+      "concepto_psicologico": "Carga cognitiva",
+      "mecanismo": "La limitación de palabras en pantalla reduce la carga cognitiva del usuario, ya que no tiene que procesar una gran cantidad de información simultáneamente. Esto facilita la comprensión y el procesamiento de la información, y reduce la fatiga mental."
+    },
+    {
+      "recurso": "Tipografía Inter Bold ≥48px",
+      "concepto_psicologico": "Memoria de trabajo",
+      "mecanismo": "La tipografía clara y grande facilita la lectura y el procesamiento de la información, lo que reduce la carga en la memoria de trabajo. La memoria de trabajo se encarga de mantener y manipular la información en la mente durante un período breve, y la tipografía adecuada ayuda a reducir la sobrecarga y a mejorar la retención de la información."
+    },
+    {
+      "recurso": "Hook textual de alto impacto en el primer frame",
+      "concepto_psicologico": "Motivación",
+      "mecanismo": "El hook textual de alto impacto motiva al usuario a seguir viendo el video, ya que despierta su interés y curiosidad. La motivación es un factor clave para mantener la atención y el compromiso del usuario, y un hook efectivo puede aumentar la motivación y el deseo de aprender más."
+    },
+    {
+      "recurso": "Micro-refuerzo visual al cerrar cada escena",
+      "concepto_psicologico": "Recompensa inmediata",
+      "mecanismo": "El micro-refuerzo visual proporciona una recompensa inmediata al usuario, lo que refuerza su comportamiento y lo motiva a seguir viendo el video. La recompensa inmediata puede ser un factor clave para mantener la atención y el compromiso del usuario, ya que proporciona una sensación de logro y satisfacción."
+    },
+    {
+      "recurso": "Figura central sobre fondo limpio (figura-fondo)",
+      "concepto_psicologico": "Emoción",
+      "mecanismo": "La figura central sobre fondo limpio puede evocar emociones en el usuario, ya que la simplicidad y la claridad visual pueden crear una sensación de calma y serenidad. La emoción juega un papel importante en la atención y el compromiso del usuario, ya que las emociones pueden influir en la percepción y el procesamiento de la información."
+    },
+    {
+      "recurso": "Tipografía Inter Bold ≥48px",
+      "concepto_psicologico": "Legibilidad",
+      "mecanismo": "La tipografía clara y grande facilita la legibilidad del texto, lo que reduce la fatiga visual y mejora la comprensión de la información. La legibilidad es un factor clave para mantener la atención y el compromiso del usuario, ya que la información clara y fácil de leer es más probable que sea procesada y recordada."
+    },
+    {
+      "recurso": "Máximo 3 elementos visuales simultáneos",
+      "concepto_psicologico": "Jerarquía visual",
+      "mecanismo": "La limitación de elementos visuales simultáneos establece una jerarquía visual clara, lo que facilita la percepción y el procesamiento de la información. La jerarquía visual ayuda a guiar la atención del usuario y a reducir la sobrecarga visual, lo que mejora la comprensión y la retención de la información."
+    },
+    {
+      "recurso": "Animación de entrada de texto (typewriter o fade)",
+      "concepto_psicologico": "Reducción de fricción",
+      "mecanismo": "La animación de entrada de texto reduce la fricción visual y cognitiva, lo que facilita la percepción y el procesamiento de la información. La reducción de fricción ayuda a mantener la atención y el compromiso del usuario, ya que la información se presenta de manera clara y fluida, sin interrupciones ni obstáculos."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "frase": "No estás roto",
+      "audio_path": "output\\audio_scene_1.mp3",
+      "provider": "gtts",
+      "generated": true
+    },
+    {
+      "scene_id": 2,
+      "frase": "El scroll te engaña",
+      "audio_path": "output\\audio_scene_2.mp3",
+      "provider": "gtts",
+      "generated": true
+    },
+    {
+      "scene_id": 3,
+      "frase": "Toma el control",
+      "audio_path": "output\\audio_scene_3.mp3",
+      "provider": "gtts",
+      "generated": true
+    }
+  ],
+  "full_audio_path": "output\\audio_full.mp3",
+  "voice_delay_s": 0.5,
+  "total": 3
+}

@@ -1,0 +1,65 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "scores": {
+        "identidad": 1.0,
+        "ambiente": 1.0,
+        "fisica": 1.0,
+        "camara": 1.0,
+        "texto": 1.0,
+        "duracion": 1.0,
+        "carga_cognitiva": 1.0,
+        "saliencia": 1.0,
+        "recompensa": 0.75,
+        "legibilidad": 1.0
+      },
+      "score_global": 0.975,
+      "score_cognitivo": 0.975,
+      "aprobado": true,
+      "observaciones": "La escena cumple con todos los criterios, pero podría mejorar con un elemento de cierre positivo más claro."
+    },
+    {
+      "scene_id": 2,
+      "scores": {
+        "identidad": 0.9,
+        "ambiente": 0.9,
+        "fisica": 0.9,
+        "camara": 0.9,
+        "texto": 0.8,
+        "duracion": 0.75,
+        "carga_cognitiva": 0.8,
+        "saliencia": 0.8,
+        "recompensa": 0.6,
+        "legibilidad": 0.8
+      },
+      "score_global": 0.825,
+      "score_cognitivo": 0.75,
+      "aprobado": false,
+      "observaciones": "La escena tiene un número de palabras en pantalla mayor al recomendado y la duración objetivo no se alcanza con los parámetros dados."
+    },
+    {
+      "scene_id": 3,
+      "scores": {
+        "identidad": 1.0,
+        "ambiente": 1.0,
+        "fisica": 1.0,
+        "camara": 1.0,
+        "texto": 1.0,
+        "duracion": 1.0,
+        "carga_cognitiva": 1.0,
+        "saliencia": 1.0,
+        "recompensa": 0.8,
+        "legibilidad": 1.0
+      },
+      "score_global": 0.98,
+      "score_cognitivo": 0.98,
+      "aprobado": true,
+      "observaciones": "La escena cumple con todos los criterios y tiene un elemento de cierre positivo claro."
+    }
+  ],
+  "reel_aprobado": false,
+  "escenas_para_regenerar": [
+    2
+  ]
+}
